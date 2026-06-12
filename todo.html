@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | To-Do List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <nav>
+      <div class="logo">My Portfolio</div>
+      <ul>
+        <li><a href="index.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="todo.html" class="active">To-Do List</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <section>
+      <h2>📝 To-Do List</h2>
+      <p>Tasks are saved automatically using localStorage</p>
+      
+      <div class="todo-container">
+        <div class="todo-input">
+          <input type="text" id="todoInput" placeholder="Enter a new task...">
+          <button id="addBtn">Add Task</button>
+        </div>
+        
+        <ul id="todoList"></ul>
+      </div>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 My Portfolio. All rights reserved.</p>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

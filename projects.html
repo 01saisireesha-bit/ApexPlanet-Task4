@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | Projects</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <nav>
+      <div class="logo">My Portfolio</div>
+      <ul>
+        <li><a href="index.html">About</a></li>
+        <li><a href="projects.html" class="active">Projects</a></li>
+        <li><a href="todo.html">To-Do List</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <section>
+      <h2>My Projects</h2>
+      <div class="projects-grid">
+        <div class="project-card">
+          <h3>Weather App</h3>
+          <p>Real-time weather data using API. Displays temperature, humidity, and conditions.</p>
+        </div>
+        <div class="project-card">
+          <h3>E-commerce Store</h3>
+          <p>Product listing with cart functionality and checkout simulation.</p>
+        </div>
+        <div class="project-card">
+          <h3>Task Manager</h3>
+          <p>To-do list application with localStorage persistence.</p>
+        </div>
+        <div class="project-card">
+          <h3>Portfolio Site</h3>
+          <p>Responsive multi-page portfolio website.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Listing with Filter & Sort -->
+    <section class="product-section">
+      <h2>Product Listing Demo</h2>
+      
+      <div class="filters">
+        <select id="categoryFilter">
+          <option value="all">All Categories</option>
+          <option value="electronics">Electronics</option>
+          <option value="clothing">Clothing</option>
+          <option value="books">Books</option>
+        </select>
+        
+        <input type="number" id="priceFilter" placeholder="Max Price">
+        
+        <select id="sortBy">
+          <option value="default">Sort: Default</option>
+          <option value="price-asc">Price: Low to High</option>
+          <option value="price-desc">Price: High to Low</option>
+          <option value="rating">Rating: High to Low</option>
+        </select>
+      </div>
+
+      <div id="productsContainer" class="products-grid"></div>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 My Portfolio. All rights reserved.</p>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
